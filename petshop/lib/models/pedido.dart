@@ -21,8 +21,9 @@ class Pedido {
   DateTime get fecha => _fecha;
 
   set id(int value) {
-    if(value >= 0)
-    _id = value;
+    if(value >= 0) {
+      _id = value;
+    }
   }
 
   set cliente(Cliente value) {

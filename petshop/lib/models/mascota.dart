@@ -1,5 +1,6 @@
+import 'entidad.dart';
 
-class Mascota {
+class Mascota extends Entidad {
 
   int _id;
   String _nombre;
@@ -9,6 +10,7 @@ class Mascota {
   bool _disponible;
 
   Mascota(
+    super.id,
     this._id,
     this._nombre,
     this._especie,
@@ -18,7 +20,7 @@ class Mascota {
   );
 
 
-  Mascota.vacia()
+  Mascota.vacia(super.id)
       : _id = 0,
         _nombre = '',
         _especie = '',
@@ -35,28 +37,32 @@ class Mascota {
   bool get disponible => _disponible;
 
   set id(int value) {
-    if(value >= 0)
-    _id = value;
+    if(value >= 0) {
+      _id = value;
+    }
   }
 
   set nombre(String value) {
-    if(value.isNotEmpty)
-    _nombre = value;
+    if(value.isNotEmpty) {
+      _nombre = value;
+    }
   } 
   set especie(String value) {
-    if(value.isNotEmpty)
-    _especie = value;
+    if(value.isNotEmpty) {
+      _especie = value;
+    }
   } 
   set edad(int value) {
-    if(value >= 0)
-    _edad = value;
+    if(value >= 0) {
+      _edad = value;
+    }
   }
   set precio(double value) {
-    if(value >= 0)
-    _precio = value;
+    if(value >= 0) {
+      _precio = value;
+    }
   }
   set disponible(bool value) {
-    if(value != null)
     _disponible = value;
   }
 
